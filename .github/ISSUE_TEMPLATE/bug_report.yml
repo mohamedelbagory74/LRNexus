@@ -1,0 +1,35 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve LR Nexus. **Do not post tokens, passwords, host names, IP addresses or customer data.** Mask them first.
+        Security issues: please use **Security → Report a vulnerability** instead of a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: LR Nexus version
+      placeholder: "e.g. 2.0.0"
+    validations:
+      required: true
+  - type: input
+    id: logrhythm
+    attributes:
+      label: LogRhythm version
+      placeholder: "e.g. 7.26"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Steps to reproduce help a lot. If LR Nexus wrote LRNexus-data\crash.log, attach the relevant part (check it for names first).
+    validations:
+      required: true
+  - type: checkboxes
+    id: masked
+    attributes:
+      label: Data check
+      options:
+        - label: I removed tokens, passwords, host names, IP addresses and customer data from this report.
+          required: true

@@ -1,0 +1,21 @@
+name: Idea or feedback
+description: A check you'd like, a win to share, or something that got in your way
+labels: [feedback]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback?
+      options:
+        - A check or feature I'd like
+        - What LR Nexus caught in my SIEM
+        - Something confusing or slow
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell us more
+      description: Never include tokens, passwords, host names, IP addresses or customer data.
+    validations:
+      required: true
